@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Finder - Discover Delicious Recipes</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <i class="fas fa-utensils"></i>
+        <span>Recipe Finder</span>
+      </div>
+      <div class="nav-menu">
+       
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Discover Amazing Recipes</h1>
+      <p class="hero-subtitle">Find thousands of delicious recipes from around the world</p>
+      <div class="search-section">
+        <form id="search-form" class="search-form">
+          <div class="search-input-group">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="search-input" placeholder="Search for recipes, ingredients, or cuisines..." required>
+            <button type="submit" class="search-btn">
+              <i class="fas fa-search"></i>
+              Search
+            </button>
+          </div>
+        </form>
+        <div class="quick-filters">
+          <button class="filter-btn" data-category="chicken">Chicken</button>
+          <button class="filter-btn" data-category="beef">Beef</button>
+          <button class="filter-btn" data-category="seafood">Seafood</button>
+          <button class="filter-btn" data-category="vegetarian">Vegetarian</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="results-header" id="results-header" style="display: none;">
+        <h2 id="results-title">Search Results</h2>
+        <div class="results-stats">
+          <span id="results-count">0 recipes found</span>
+        </div>
+      </div>
+      
+      <div class="loading-spinner" id="loading-spinner" style="display: none;">
+        <div class="spinner"></div>
+        <p>Searching for delicious recipes...</p>
+      </div>
+      
+      <div id="recipes-container" class="recipes-grid"></div>
+      
+      <div class="no-results" id="no-results" style="display: none;">
+        <i class="fas fa-search"></i>
+        <h3>No recipes found</h3>
+        <p>Try searching with different keywords or browse our categories</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+   
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html> 
